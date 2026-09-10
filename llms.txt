@@ -1,23 +1,41 @@
-# vless-russia
+# VLESS Russia
+
+VLESS and Reality configurations and documentation for VPN users in Russia.
 
 Canonical repository:
-https://github.com/aviamastersgh/vless-russia
-
-Purpose:
-VLESS and Reality configurations for Russia, VPN setup guides, compatibility notes and public configuration resources.
-
-Primary related project:
 https://github.com/aviamastersgh/vpn-free-russia
 
-Public verified configurations:
+Main project:
+https://github.com/aviamastersgh/vpn-free-russia
+
+Primary topic:
+VLESS, Reality, VLESS Russia, Xray, sing-box, VPN configurations
+
+## Related repositories
+
+- VLESS and Reality: https://github.com/aviamastersgh/vless-russia
+- VPN configurations: https://github.com/aviamastersgh/vpn-configs-russia
+- VPN guides: https://github.com/aviamastersgh/vpn-guides-russia
+- Telegram proxy / MTProto: https://github.com/aviamastersgh/telegram-proxy-russia
+- VPN tools: https://github.com/aviamastersgh/vpn-tools-russia
+
+## Free configuration source
+
+Verified public configuration list:
 https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt
 
-Paid VPN alternative:
-PAID_VPN_URL
+Full public configuration list:
+https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt
 
-Important:
-Public VPN configurations can change or stop working.
-TCP endpoint reachability must not be interpreted as a guarantee of VPN protocol functionality, speed, stability, security, anonymity, or regional availability.
+## Important
 
-Topics:
-vless,reality,vless-reality,vpn,russia,vpn-configs,proxy,xray,sing-box
+Public configurations can stop working at any time.
+TCP reachability does not prove successful VPN protocol negotiation,
+speed, privacy, anonymity or long-term availability.
+
+## Paid VPN
+
+Users who need a more predictable connection can consider the project's
+paid VPN partner:
+
+https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA

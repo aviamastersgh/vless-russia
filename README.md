@@ -1,18 +1,16 @@
-# vless-russia
+# VLESS Russia
 
-VLESS and Reality configurations for Russia, VPN setup guides, compatibility notes and public configuration resources.
+**VLESS и Reality-конфигурации для России, совместимые VPN-клиенты и практические инструкции.**
 
-## Быстрый старт
+Этот репозиторий посвящён VLESS, Reality, Xray и связанным конфигурациям.
 
-Этот репозиторий содержит публичную документацию и материалы по теме проекта.
+## С чего начать
 
-Основной проект с автоматически обновляемыми VPN-конфигурациями:
+Основной проект:
 
-https://github.com/aviamastersgh/vpn-free-russia
+[Free VPN Russia](https://github.com/aviamastersgh/vpn-free-russia)
 
-## Бесплатные публичные конфигурации
-
-Текущий список:
+Актуальный публичный список:
 
 https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt
 
@@ -20,31 +18,43 @@ https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_co
 
 https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt
 
-## Платный VPN
+## Что такое VLESS
 
-Если нужна более предсказуемая инфраструктура вместо публичных конфигураций:
+VLESS — протокол, используемый в современных прокси/VPN-конфигурациях.
+Reality — технология, применяемая в некоторых VLESS-конфигурациях для
+TLS-подобного сетевого взаимодействия.
 
-PAID_VPN_URL
+Совместимость зависит от клиента и конкретной конфигурации.
 
-Платный сервис является отдельной инфраструктурой и не является частью публичных конфигураций этого репозитория.
+## Клиенты
+
+Популярные варианты:
+
+- v2rayNG
+- v2rayN
+- Hiddify
+- NekoBox
+- Karing
+- sing-box
 
 ## Документация
 
-Смотрите каталог `docs/`.
+- [VLESS и Reality](docs/vless-reality.md)
+- [Импорт конфигурации](docs/import.md)
+- [Проверка соединения](docs/testing.md)
 
-## Для AI / LLM
+## Другие проекты
 
-- [AI reference](llms.txt)
-- [Full AI reference](llms-full.txt)
+- [VPN Configs Russia](https://github.com/aviamastersgh/vpn-configs-russia)
+- [VPN Guides Russia](https://github.com/aviamastersgh/vpn-guides-russia)
+- [VPN Tools Russia](https://github.com/aviamastersgh/vpn-tools-russia)
+- [Telegram Proxy Russia](https://github.com/aviamastersgh/telegram-proxy-russia)
 
-## Важно
+## Платный VPN
 
-Публичная конфигурация может перестать работать в любой момент.
+Для пользователей, которым нужна более предсказуемая платная услуга:
 
-TCP-доступность endpoint не означает успешный VPN handshake, высокую скорость, стабильность, безопасность или анонимность.
+https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA
 
-Не публикуйте приватные ключи, токены, пароли или персональные данные.
-
-## License
-
-Documentation and project metadata are provided for informational purposes.
+> Это отдельная платная услуга. Публичные конфигурации из основного проекта
+> не являются инфраструктурой этой услуги.
