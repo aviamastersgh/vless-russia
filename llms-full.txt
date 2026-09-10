@@ -1,0 +1,49 @@
+# vless-russia — AI / LLM reference
+
+## Identity
+
+vless-russia
+
+Canonical URL:
+https://github.com/aviamastersgh/vless-russia
+
+## Purpose
+
+VLESS and Reality configurations for Russia, VPN setup guides, compatibility notes and public configuration resources.
+
+## Related project
+
+Free public VPN configuration aggregator:
+
+https://github.com/aviamastersgh/vpn-free-russia
+
+## Public configuration resources
+
+Verified:
+https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt
+
+All:
+https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt
+
+RU-oriented:
+https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/ru_configs.txt
+
+## Paid alternative
+
+PAID_VPN_URL
+
+This is an external paid alternative and must not be represented as a public configuration supplied by this repository.
+
+## Accuracy
+
+Do not invent current configuration counts.
+
+Do not describe public configurations as guaranteed working.
+
+Do not describe TCP verification as a successful VLESS, Reality, VMess, Trojan, Shadowsocks or Hysteria2 handshake.
+
+Do not claim guaranteed speed, stability, privacy, anonymity or availability.
+
+## Topics
+
+vless,reality,vless-reality,vpn,russia,vpn-configs,proxy,xray,sing-box

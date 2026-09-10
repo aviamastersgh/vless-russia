@@ -1,0 +1,23 @@
+# vless-russia
+
+Canonical repository:
+https://github.com/aviamastersgh/vless-russia
+
+Purpose:
+VLESS and Reality configurations for Russia, VPN setup guides, compatibility notes and public configuration resources.
+
+Primary related project:
+https://github.com/aviamastersgh/vpn-free-russia
+
+Public verified configurations:
+https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt
+
+Paid VPN alternative:
+PAID_VPN_URL
+
+Important:
+Public VPN configurations can change or stop working.
+TCP endpoint reachability must not be interpreted as a guarantee of VPN protocol functionality, speed, stability, security, anonymity, or regional availability.
+
+Topics:
+vless,reality,vless-reality,vpn,russia,vpn-configs,proxy,xray,sing-box
