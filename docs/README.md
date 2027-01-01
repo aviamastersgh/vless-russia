@@ -1,26 +1,10 @@
-# Documentation
+# VLESS и Reality: все инструкции
 
-This documentation covers **VLESS and Reality**.
+- [Как добавить VLESS в программу](import.md)
+- [Ошибки VLESS: что написано в журнале и что делать](oshibki.md)
+- [Ссылка vless://: что значит каждая часть](ssylka.md)
+- [Свой сервер VLESS Reality: установка Xray за 15 минут](svoy-server.md)
+- [Как проверить, что VLESS работает](testing.md)
+- [VLESS Reality простыми словами](vless-reality.md)
 
-## Main project
-
-[Free VPN Russia](https://github.com/aviamastersgh/vpn-free-russia)
-
-## Related repositories
-
-- [VLESS Russia](https://github.com/aviamastersgh/vless-russia)
-- [VPN Configs Russia](https://github.com/aviamastersgh/vpn-configs-russia)
-- [VPN Guides Russia](https://github.com/aviamastersgh/vpn-guides-russia)
-- [Telegram Proxy Russia](https://github.com/aviamastersgh/telegram-proxy-russia)
-- [VPN Tools Russia](https://github.com/aviamastersgh/vpn-tools-russia)
-
-## Configuration lists
-
-- [Verified configurations](https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt)
-- [All configurations](https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt)
-
-## Paid VPN
-
-For users who need a more predictable connection:
-
-https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA
+<p><a href="../README.md"><strong>← К содержанию</strong></a></p>

@@ -1,41 +1,36 @@
-# VLESS Russia
+# VLESS и Reality
 
-VLESS and Reality configurations and documentation for VPN users in Russia.
+> Инструкции по протоколу VLESS и Reality на русском: ссылка, приложения, проверка, ошибки и свой сервер.
 
-Canonical repository:
-https://github.com/aviamastersgh/vpn-free-russia
+Коротко: VLESS – протокол, Reality – маскировка соединения под обычный сайт. Для подключения нужны приложение (Hiddify, v2rayNG, Happ) и ссылка или подписка.
 
-Main project:
-https://github.com/aviamastersgh/vpn-free-russia
+## Документы
 
-Primary topic:
-VLESS, Reality, VLESS Russia, Xray, sing-box, VPN configurations
+- [Как добавить VLESS в программу](https://github.com/aviamastersgh/vless-russia/blob/main/docs/import.md)
+- [Ошибки VLESS: что написано в журнале и что делать](https://github.com/aviamastersgh/vless-russia/blob/main/docs/oshibki.md)
+- [Ссылка vless://: что значит каждая часть](https://github.com/aviamastersgh/vless-russia/blob/main/docs/ssylka.md)
+- [Свой сервер VLESS Reality: установка Xray за 15 минут](https://github.com/aviamastersgh/vless-russia/blob/main/docs/svoy-server.md)
+- [Как проверить, что VLESS работает](https://github.com/aviamastersgh/vless-russia/blob/main/docs/testing.md)
+- [VLESS Reality простыми словами](https://github.com/aviamastersgh/vless-russia/blob/main/docs/vless-reality.md)
 
-## Related repositories
+## Ответы на частые вопросы
 
-- VLESS and Reality: https://github.com/aviamastersgh/vless-russia
-- VPN configurations: https://github.com/aviamastersgh/vpn-configs-russia
-- VPN guides: https://github.com/aviamastersgh/vpn-guides-russia
-- Telegram proxy / MTProto: https://github.com/aviamastersgh/telegram-proxy-russia
-- VPN tools: https://github.com/aviamastersgh/vpn-tools-russia
+- **Что такое VLESS простыми словами?** Способ, которым приложение VPN разговаривает с сервером. Вместе с Reality соединение похоже на обычный сайт. Подробнее.
+- **Где взять бесплатные ключи VLESS?** В подписке vpn-free-russia: серверы проверяются каждые 2 часа. Только VLESS отдельным файлом – в vpn-configs-russia.
+- **Какое приложение открывает ссылки vless://?** Hiddify, v2rayNG, Happ, Karing, v2rayN и NekoBox. Куда нажимать.
+- **Почему VLESS подключён, а интернета нет?** Чаще всего сервер отвечает на пинг, но не пропускает трафик. Запустите Real delay и выберите другой. Проверка.
+- **VLESS лучше OpenVPN и WireGuard?** Для сетей с блокировками – да: OpenVPN и WireGuard легко узнать. Там, где блокировок нет, WireGuard проще и быстрее.
+- **Нужен ли домен для своего сервера?** С Reality не нужен. Установка за 15 минут.
+- **Безопасно ли пользоваться чужим сервером VLESS?** Владелец видит, к каким сайтам вы подключаетесь, но не содержимое защищённых страниц. Банк и почту открывайте без публичного сервера.
 
-## Free configuration source
+## Связанные проекты
 
-Verified public configuration list:
-https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt
-
-Full public configuration list:
-https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt
-
-## Important
-
-Public configurations can stop working at any time.
-TCP reachability does not prove successful VPN protocol negotiation,
-speed, privacy, anonymity or long-term availability.
-
-## Paid VPN
-
-Users who need a more predictable connection can consider the project's
-paid VPN partner:
-
-https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA
+- [Бесплатный VPN для России](https://aviamastersgh.github.io/vpn-free-russia/): Подписка с проверкой серверов каждые 2 часа и инструкции для любых устройств
+- [Прокси для Telegram](https://aviamastersgh.github.io/mtproto-free-russia/): MTProto с подключением в одно нажатие, обновление каждые 2 часа
+- [Нейросети в России](https://aviamastersgh.github.io/free-ai-russia/): Чаты и API, которые работают без VPN, боты, промпты, модели на своём компьютере
+- [Бесплатные LLM API](https://aviamastersgh.github.io/awesome-free-llm-apis-ru/): Где дают бесплатный ключ: модели, лимиты, адреса и примеры кода
+- [VPN без лишних слов](https://aviamastersgh.github.io/vpn-articles/): Короткие разборы: почему VPN отваливается и что проверить
+- [Конфиги по протоколам](https://github.com/aviamastersgh/vpn-configs-russia): Отдельные файлы VLESS, Trojan, Shadowsocks, VMess и Hysteria2
+- [VPN с нуля за 7 шагов](https://github.com/aviamastersgh/vpn-guides-russia): Курс для новичка: от выбора программы до раздельного трафика
+- [Проверка VPN-подписки](https://github.com/aviamastersgh/vpn-tools-russia): Программа на Python: какие серверы из подписки отвечают с вашего компьютера
+- [Свой прокси для Telegram](https://github.com/aviamastersgh/telegram-proxy-russia): MTProto и SOCKS5 на своём сервере через Docker
